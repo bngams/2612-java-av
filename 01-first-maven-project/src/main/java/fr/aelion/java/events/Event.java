@@ -33,6 +33,11 @@ public class Event {
         return start.plus(duration);
     }
 
+    public boolean isDayOff() {
+        // GET HTTP API data.gouv
+        return true;
+    }
+
     @Override
     public String toString() {
         return EventFormatter.formatEvent(this);

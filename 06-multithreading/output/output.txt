@@ -1,0 +1,6 @@
+file #1 line 2
+file #1 line 4
+This is file #2 line 2
+This is file #2 line 4
+Lastly we have file #3 line 2
+Lastly we have file #3 line 4
